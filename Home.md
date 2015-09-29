@@ -15,5 +15,6 @@
 * <http://www.hiredintech.com/topcoder-tutorial/>
 * <https://www.coursera.org/course/algs4partI>
 * <http://www.codewars.com>
+* <http://rosettacode.org/wiki/Category:Sorting_Algorithms>
 * <http://e-maxx.ru/algo/>
 * <http://algolist.manual.ru/>
