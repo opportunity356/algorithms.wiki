@@ -10,7 +10,8 @@
 ### Деревья
 
 # Полезные материалы, практика
-https://projecteuler.net
-https://www.topcoder.com/my-dashboard
-http://www.hiredintech.com/topcoder-tutorial/
-https://www.coursera.org/course/algs4partI
+* https://projecteuler.net
+* https://www.topcoder.com/my-dashboard
+* http://www.hiredintech.com/topcoder-tutorial/
+* https://www.coursera.org/course/algs4partI
+* http://www.codewars.com
