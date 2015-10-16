@@ -12,7 +12,7 @@
 
 ### Улучшения:
 * [SmoothSort](https://en.wikipedia.org/wiki/Smoothsort) - модификация HeapSort, работающая на почти отсортивованных данных за время близкое к O(n)
-* [IntroSort]()
+* [IntroSort](https://en.wikipedia.org/wiki/Introsort) - гибридная сортировка, сочитающая быстроту QuickSort в среднем случае и оптимальное время HeapSort в худшем случае
 
 Задачи:
 1. реализовать 
